@@ -1,0 +1,13 @@
+# Secrets : jamais sur GitHub
+secrets.h
+
+# Fichiers produits par la compilation
+build/
+*.bin
+*.elf
+*.hex
+*.o
+
+# Fichiers système
+.DS_Store
+Thumbs.db

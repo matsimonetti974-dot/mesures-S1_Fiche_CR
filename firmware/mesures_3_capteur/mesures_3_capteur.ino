@@ -23,7 +23,7 @@ const uint32_t CLIGNOTE_MS   = 250;    // demi-période de clignotement de la LE
 const float    SEUIL_T       = 28.0;   // °C
 const float    SEUIL_H       = 65.0;   // %HR
 
-#define DHT_PIN   D2
+#define DHT_PIN   D6
 #define DHT_TYPE  DHT22
 #define LED_PIN   D4
 
